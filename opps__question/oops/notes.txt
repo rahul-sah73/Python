@@ -1,0 +1,25 @@
+Object-Oriented Programming (OOP) is a programming style where programs are built
+using objects that represent real-world entities and contain data (attributes) and 
+functions (methods) together.
+
+Main concepts of OOP:
+Class – Blueprint for creating objects.
+Object – Instance of a class.
+Encapsulation – Wrapping data and methods together in one unit.
+Abstraction – Hiding internal details and showing only necessary features.
+Inheritance – One class acquiring properties of another class.
+Polymorphism – Same function behaving differently for different objects.
+
+
+OOPS (Object-Oriented Programming System) is a way of writing programs by thinking in terms of real-world objects instead of only instructions and logic.
+Think of your program like the real world 👇
+Simple idea of OOPS
+
+In real life:
+You have a car
+A car has properties → color, brand, speed
+A car has actions → start(), stop(), drive()
+
+In OOPS:
+A Class = blueprint (design)
+An Object = real thing made from the design
